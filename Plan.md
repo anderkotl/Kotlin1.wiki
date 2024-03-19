@@ -7,7 +7,7 @@
 * параметрический полиморфизм - истинный полиморфизм.
 ### 2. Класы и объекты в ООП
 * Class - логика, функции
-* Data class - шаблон данных. data class user (val name:String, val age:Int, val isDeveloper: Boolean)
+* Data class - шаблон данных. data class user (val name: String, val age: Int, val isDeveloper: Boolean)
 ### 3. Переменная в ООП
 *  Создаются классы в которых используются объекты в виде переменных.  
 *  Класс это файл(сущность) где храниться логика.  
